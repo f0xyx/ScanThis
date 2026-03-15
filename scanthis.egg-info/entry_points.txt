@@ -1,0 +1,2 @@
+[console_scripts]
+scanthis = scanthis.cli:main
